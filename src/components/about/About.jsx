@@ -31,9 +31,7 @@ function About() {
         </h3>
         {/*About me*/}
         <p className='text-base text-gray-400 sm:text-lg md:text-lg mt-8 leading-relaxed'> 
-          I am a Frontend Developer with over 1 year of building 
-          web applications. Skilled in frontened and learning backend
-          I am learning mern stack.
+          I am a Frontend Developer with 1+ year of experience building responsive web applications. I focus on clean UI, performance, and maintainable code. I am currently learning backend development and the MERN stack to expand my full-stack skills.
         </p>
         {/*Resume button  */}
 
